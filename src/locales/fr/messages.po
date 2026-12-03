@@ -629,8 +629,8 @@ msgstr "Fondée par"
 
 #. Reading Room Actual Hours
 #: src/components/Footer/index.jsx:50
-msgid "From October 1 to March 31:<0/>Tuesday to Friday, 9:30 a.m. to 5:00 p.m.<1/>From April 1 to September 30:<2/>Monday to Friday, 9:30 a.m. to 5:00 p.m.<3/>"
-msgstr "Du 1er octobre au 31 mars :<0/>Du mardi au vendredi, de 9 h 30 à 17 h 00<1/>Du 1er avril au 30 septembre :<2/>Du lundi au vendredi, de 9 h 30 à 17 h 00<3/>"
+msgid "From October 1 to March 31:<0/>Tuesday to Friday, 9:30 a.m. to 4:45 p.m.<1/>From April 1 to September 30:<2/>Monday to Friday, 9:30 a.m. to 4:45 p.m.<3/>"
+msgstr "Du 1er octobre au 31 mars :<0/>Du mardi au vendredi, de 9 h 30 à 16 h 45<1/>Du 1er avril au 30 septembre :<2/>Du lundi au vendredi, de 9 h 30 à 16 h 45<3/>"
 
 #. Site map link to home page
 #: src/components/PageSiteMap/index.jsx:21
