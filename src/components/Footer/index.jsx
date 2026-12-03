@@ -48,8 +48,8 @@ const Footer = () => (
             </p>
             <p className='footer-primary__text'>
               <Trans comment='Reading Room Actual Hours'>
-                From October 1 to March 31:<br/>Tuesday to Friday, 9:30 a.m. to 5:00 p.m.<br/>
-                From April 1 to September 30:<br/>Monday to Friday, 9:30 a.m. to 5:00 p.m.<br/>
+                From October 1 to March 31:<br/>Tuesday to Friday, 9:30 a.m. to 4:45 p.m.<br/>
+                From April 1 to September 30:<br/>Monday to Friday, 9:30 a.m. to 4:45 p.m.<br/>
               </Trans>
             </p>
             <PrimaryLinkAccessMaterials />
