@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.2.2](https://github.com/RockefellerArchiveCenter/dimes/compare/v2.2.1...v2.2.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** Dependency Updates ([cba89dc](https://github.com/RockefellerArchiveCenter/dimes/commit/cba89dccb03ce1aacf9f902209de7305b66545c2))
+* **deps:** Scheduled dependency updates ([21575d1](https://github.com/RockefellerArchiveCenter/dimes/commit/21575d19d20d7d730431414c80d14fda34068dc7))
+* update reading room hours in footer ([f5ad239](https://github.com/RockefellerArchiveCenter/dimes/commit/f5ad2394654e1493fe5907a1f8dce550df01880e))
+
 ## [2.2.1](https://github.com/RockefellerArchiveCenter/dimes/compare/v2.2.0...v2.2.1) (2026-11-09)
 
 
