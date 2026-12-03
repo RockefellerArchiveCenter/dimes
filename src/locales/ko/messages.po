@@ -629,8 +629,8 @@ msgstr "설립자"
 
 #. Reading Room Actual Hours
 #: src/components/Footer/index.jsx:50
-msgid "From October 1 to March 31:<0/>Tuesday to Friday, 9:30 a.m. to 5:00 p.m.<1/>From April 1 to September 30:<2/>Monday to Friday, 9:30 a.m. to 5:00 p.m.<3/>"
-msgstr "10월 1일부터 3월 31일까지:<0/>화요일~금요일, 오전 9시 30분~오후 5시<1/>4월 1일부터 9월 30일까지:<2/>월요일~금요일, 오전 9시 30분~오후 5시<3/>"
+msgid "From October 1 to March 31:<0/>Tuesday to Friday, 9:30 a.m. to 4:45 p.m.<1/>From April 1 to September 30:<2/>Monday to Friday, 9:30 a.m. to 4:45 p.m.<3/>"
+msgstr "10월 1일부터 3월 31일까지:<0/>화요일~금요일, 오전 9시 30분~오후 4시 45분<1/>4월 1일부터 9월 30일까지:<2/>월요일~금요일, 오전 9시 30분~오후 4시 45분<3/>"
 
 #. Site map link to home page
 #: src/components/PageSiteMap/index.jsx:21

@@ -629,8 +629,8 @@ msgstr "Kurucusu"
 
 #. Reading Room Actual Hours
 #: src/components/Footer/index.jsx:50
-msgid "From October 1 to March 31:<0/>Tuesday to Friday, 9:30 a.m. to 5:00 p.m.<1/>From April 1 to September 30:<2/>Monday to Friday, 9:30 a.m. to 5:00 p.m.<3/>"
-msgstr "1 Ekim'den 31 Mart'a kadar:<0/>Salı'dan Cuma'ya, 09:30 - 17:00 arası<1/>1 Nisan'dan 30 Eylül'e kadar:<2/>Pazartesi'den Cuma'ya, 09:30 - 17:00 arası<3/>"
+msgid "From October 1 to March 31:<0/>Tuesday to Friday, 9:30 a.m. to 4:45 p.m.<1/>From April 1 to September 30:<2/>Monday to Friday, 9:30 a.m. to 4:45 p.m.<3/>"
+msgstr "1 Ekim'den 31 Mart'a kadar:<0/>Salı'dan Cuma'ya, 09:30 - 16:45 arası<1/>1 Nisan'dan 30 Eylül'e kadar:<2/>Pazartesi'den Cuma'ya, 09:30 - 16:45 arası<3/>"
 
 #. Site map link to home page
 #: src/components/PageSiteMap/index.jsx:21
