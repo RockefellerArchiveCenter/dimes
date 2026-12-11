@@ -667,16 +667,6 @@ msgstr "Élément ajouté à la liste"
 msgid "Item removed from list"
 msgstr "Élément retiré de la liste"
 
-#. Accessible label for the pagination button that skips back several pages
-#: src/components/Pagination/index.jsx:27
-msgid "Jump backward several pages"
-msgstr "Reculer de plusieurs pages"
-
-#. Accessible label for the pagination button that skips ahead several pages
-#: src/components/Pagination/index.jsx:23
-msgid "Jump forward several pages"
-msgstr "Avancer de plusieurs pages"
-
 #. Message displayed to jump to specific section within minimap
 #. placeholder {0}: areaHits.length
 #: src/components/Minimap/index.jsx:59
@@ -742,7 +732,7 @@ msgid "My List"
 msgstr "Mon panier"
 
 #. Accessible label for the next page pagination button
-#: src/components/Pagination/index.jsx:16
+#: src/components/Pagination/index.jsx:27
 msgid "Next page"
 msgstr "Page suivante"
 
@@ -810,10 +800,20 @@ msgstr "Organisation"
 msgid "Organizations"
 msgstr "Organisations"
 
+#. Accessible label for a page number link in the search results pagination
+#: src/components/Pagination/index.jsx:32
+msgid "Page {page}"
+msgstr "Page {page}"
+
 #. Page Not Found title
 #: src/components/PageNotFound/index.jsx:11
 msgid "Page Not Found"
 msgstr "Page introuvable"
+
+#. Accessible label for the search results pagination
+#: src/components/Pagination/index.jsx:7
+msgid "Pagination"
+msgstr "Pagination"
 
 #. Label for People category
 #: src/components/SearchForm/index.jsx:38
@@ -890,7 +890,7 @@ msgid "Preparing Request Data"
 msgstr "Préparation des données de la demande"
 
 #. Accessible label for the previous page pagination button
-#: src/components/Pagination/index.jsx:10
+#: src/components/Pagination/index.jsx:22
 msgid "Previous page"
 msgstr "Page précédente"
 

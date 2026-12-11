@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render } from '@testing-library/react'
 import { I18nApp } from '../../i18n'
 import { SearchPagination } from '..'
 
