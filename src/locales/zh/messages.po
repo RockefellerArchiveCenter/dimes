@@ -667,16 +667,6 @@ msgstr "项目已添加到列表"
 msgid "Item removed from list"
 msgstr "项目已从列表中移除"
 
-#. Accessible label for the pagination button that skips back several pages
-#: src/components/Pagination/index.jsx:27
-msgid "Jump backward several pages"
-msgstr "跳回前几页"
-
-#. Accessible label for the pagination button that skips ahead several pages
-#: src/components/Pagination/index.jsx:23
-msgid "Jump forward several pages"
-msgstr "跳到后几页"
-
 #. Message displayed to jump to specific section within minimap
 #. placeholder {0}: areaHits.length
 #: src/components/Minimap/index.jsx:59
@@ -742,7 +732,7 @@ msgid "My List"
 msgstr "我的列表"
 
 #. Accessible label for the next page pagination button
-#: src/components/Pagination/index.jsx:16
+#: src/components/Pagination/index.jsx:27
 msgid "Next page"
 msgstr "下一页"
 
@@ -810,10 +800,20 @@ msgstr "组织"
 msgid "Organizations"
 msgstr "组织"
 
+#. Accessible label for a page number link in the search results pagination
+#: src/components/Pagination/index.jsx:32
+msgid "Page {page}"
+msgstr "第{page}页"
+
 #. Page Not Found title
 #: src/components/PageNotFound/index.jsx:11
 msgid "Page Not Found"
 msgstr "未找到页面"
+
+#. Accessible label for the search results pagination
+#: src/components/Pagination/index.jsx:7
+msgid "Pagination"
+msgstr "分页"
 
 #. Label for People category
 #: src/components/SearchForm/index.jsx:38
@@ -890,7 +890,7 @@ msgid "Preparing Request Data"
 msgstr "准备申请数据"
 
 #. Accessible label for the previous page pagination button
-#: src/components/Pagination/index.jsx:10
+#: src/components/Pagination/index.jsx:22
 msgid "Previous page"
 msgstr "上一页"
 

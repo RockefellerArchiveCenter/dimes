@@ -187,15 +187,15 @@ const PageSearch = () => {
     setParams(newParams)
   }
 
-  /** Sets offset and executes search based on user input */
-  const handlePageClick = (data) => {
-    let offset = Math.ceil(data.selected * pageSize);
+  /** Sets offset and executes search based on the selected page number */
+  const handlePageClick = page => {
+    const offset = (page - 1) * pageSize
     let newParams = { ...params }
     if (offset > 0) { newParams.offset = offset } else { delete newParams.offset }
     setParams(newParams)
   };
 
-  /** Builds the href for a pagination link (react-paginate passes page numbers) */
+  /** Builds the href for a pagination link from a page number */
   const pageHref = page => buildHref(pathname, { ...params, offset: (page - 1) * pageSize })
 
   /** Changes sort based on user input */
