@@ -5,3 +5,11 @@
     margin-bottom: 0;
   }
 }
+
+// Remove underline from disabled previous/next pagination links.
+.pagination__button.disabled a {
+  &:hover,
+  &:focus {
+    text-decoration: none;
+  }
+}

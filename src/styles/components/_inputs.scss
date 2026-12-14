@@ -188,7 +188,9 @@ select {
   top: 0px;
   width: 100%;
   z-index: 999;
+  display: none;
   &.open {
+    display: block;
     border: 1px solid abs.$night-grey;
   }
 }
