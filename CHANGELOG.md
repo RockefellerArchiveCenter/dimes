@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.3](https://github.com/RockefellerArchiveCenter/dimes/compare/v2.2.2...v2.2.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* hide the listbox from screen readers when its closed ([45f0d69](https://github.com/RockefellerArchiveCenter/dimes/commit/45f0d694e8ec225145eeda01bab8c200cca88666))
+* replace react-paginate with react-js-pagination to address erroneous use of aria roles ([b1c4f53](https://github.com/RockefellerArchiveCenter/dimes/commit/b1c4f53b650bd74fce0c9504a8314178f5d266d9))
+
 ## [2.2.2](https://github.com/RockefellerArchiveCenter/dimes/compare/v2.2.1...v2.2.2) (2026-12-03)
 
 
